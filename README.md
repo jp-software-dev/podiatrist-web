@@ -4,6 +4,8 @@
 
 **Sitio de una sola página para una clínica de podología clínica avanzada, enfocado en conversión, confianza y rendimiento.**
 
+🌐 **Sitio en vivo:** [consultorio-podologico.vercel.app](https://consultorio-podologico.vercel.app)
+
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
@@ -23,6 +25,7 @@
 
 - [Descripción](#-descripción)
 - [Características](#-características)
+- [Servicios incluidos](#-servicios-incluidos)
 - [Rendimiento](#-rendimiento)
 - [Tecnologías](#-tecnologías)
 - [Estructura del proyecto](#-estructura-del-proyecto)
@@ -47,11 +50,25 @@ El proyecto sigue una **arquitectura esencial**: HTML, CSS y JavaScript puros, s
 | 🧭 | **Una sola página** | Navegación con desplazamiento suave entre Inicio, Sobre mí, Servicios, Ubicación y Contacto, sin recargas. |
 | 💬 | **Conversión por WhatsApp** | Botón flotante y llamadas a la acción que abren una conversación directa para agendar citas. |
 | 🎬 | **Hero con video** | Video de fondo ligero con superposición degradada que mantiene la legibilidad del texto. |
-| 🩺 | **Catálogo de servicios** | Diez tratamientos presentados en filas editoriales con imagen, descripción y beneficios. |
+| 🩺 | **Catálogo de servicios** | Nueve tratamientos presentados en filas editoriales con imagen, descripción y beneficios. |
 | 👨‍⚕️ | **Sección "Sobre mí"** | Perfil del especialista con fotografía, formación, especialización y experiencia profesional. |
 | 📍 | **Ubicación interactiva** | Mapa integrado y datos de contacto accesibles. |
 | ✨ | **Animaciones de aparición** | Efectos sutiles al hacer scroll con GSAP y ScrollTrigger. |
 | 📱 | **100% responsivo** | Diseño *mobile-first* que se adapta a teléfonos, tabletas y escritorio. |
+
+## 🩺 Servicios incluidos
+
+La sección de servicios presenta nueve tratamientos, cada uno con imagen, descripción y beneficios:
+
+1. Consulta Diagnóstica
+2. Uñas Encarnadas
+3. Quiropodia Clínica
+4. Onicomicosis
+5. Pie Diabético
+6. Ortopodología
+7. Estudio Biomecánico de la Marcha
+8. Tratamiento de Verrugas Plantares
+9. Terapia Láser Podológica
 
 ## ⚡ Rendimiento
 
