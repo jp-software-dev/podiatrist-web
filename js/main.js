@@ -189,6 +189,11 @@ function initScrollSpy() {
             }
         });
 
+        /* El footer es demasiado corto para cruzar el umbral: al llegar al fondo se marca Contacto */
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+            current = 'contacto';
+        }
+
         /* Borra estado activo previo y marca el enlace asociado al ID actual detectado */
         navLinks.forEach(link => {
             link.classList.remove('active');
