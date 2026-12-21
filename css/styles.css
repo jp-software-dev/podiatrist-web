@@ -1076,14 +1076,6 @@ h1, h2, h3, h4 {
   }
 }
 
-/* Scroll reveal utility */
-
-/* Elementos a revelar ahora aparecen instantáneamente */
-.reveal {
-  opacity: 1;
-  transform: none;
-}
-
 /* Responsive Mobile Nav */
 
 /* Adaptaciones especiales para pantallas pequeñas (móviles y tabletas menores a 768px) */

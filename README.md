@@ -53,7 +53,7 @@ El proyecto sigue una **arquitectura esencial**: HTML, CSS y JavaScript puros, s
 | 🩺 | **Catálogo de servicios** | Nueve tratamientos presentados en filas editoriales con imagen, descripción y beneficios. |
 | 👨‍⚕️ | **Sección "Sobre mí"** | Perfil del especialista con fotografía, formación, especialización y experiencia profesional. |
 | 📍 | **Ubicación interactiva** | Mapa integrado y datos de contacto accesibles. |
-| ✨ | **Animaciones de aparición** | Efectos sutiles al hacer scroll con GSAP y ScrollTrigger. |
+| ✨ | **Animaciones de aparición** | Entrada escalonada en la portada y aparición al hacer scroll con GSAP y ScrollTrigger. Si el sistema pide reducir el movimiento, solo hay un fundido. |
 | 📱 | **100% responsivo** | Diseño *mobile-first* que se adapta a teléfonos, tabletas y escritorio. |
 
 ## 🩺 Servicios incluidos
