@@ -28,9 +28,6 @@ document.addEventListener('DOMContentLoaded', () => {
     /* Aplica la protección de contenido y anulaciones de enlaces de contacto */
     initContactProtections();
 
-    /* Inicializa el script de monitoreo de DevTools */
-    detectDevTools();
-
     /* Inyecta dinámicamente el año actual en el copyright del pie de página */
     const yearEl = document.getElementById('currentYear');
     if (yearEl) yearEl.textContent = new Date().getFullYear();
@@ -38,24 +35,29 @@ document.addEventListener('DOMContentLoaded', () => {
 
 /* Orquesta las líneas de tiempo de GSAP para la sección hero y las revelaciones al hacer scroll */
 function initAnimations() {
+    /* Si el sistema pide reducir el movimiento, solo se funde la opacidad, sin desplazamientos */
+    const move = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 1;
+
+    /* Se usa from(): el CSS deja todo visible, así que si GSAP no carga no se pierde contenido */
+
     /* Sección Hero: Línea de tiempo de entrada escalonada para títulos y estadísticas */
-    const heroTl = gsap.timeline();
-    
-    heroTl.to('.hero-title', { opacity: 1, y: 0, duration: 1.2, ease: 'power4.out' })
-          .to('.hero-subtitle', { opacity: 1, y: 0, duration: 1, ease: 'power4.out' }, '-=0.8')
-          .to('.hero-buttons', { opacity: 1, y: 0, duration: 1, ease: 'power4.out' }, '-=0.8')
-          .to('.hero-stats', { opacity: 1, x: 0, duration: 1.2, ease: 'power4.out' }, '-=1');
+    const heroTl = gsap.timeline({ defaults: { opacity: 0, ease: 'power4.out' } });
+
+    heroTl.from('.hero-title', { y: 40 * move, duration: 1.2 })
+          .from('.hero-subtitle', { y: 30 * move, duration: 1 }, '-=0.8')
+          .from('.hero-buttons', { y: 30 * move, duration: 1 }, '-=0.8')
+          .from('.hero-stats', { x: 40 * move, duration: 1.2 }, '-=1');
 
     /* Revelación de contenido: Adjunta ScrollTrigger a todos los elementos con la clase '.reveal' */
-    const reveals = document.querySelectorAll('.reveal');
-    reveals.forEach((el) => {
-        gsap.to(el, {
+    document.querySelectorAll('.reveal').forEach((el) => {
+        gsap.from(el, {
             scrollTrigger: {
                 trigger: el,
-                start: 'top 85%', 
+                start: 'top 85%',
+                once: true,
             },
-            opacity: 1,
-            y: 0,
+            opacity: 0,
+            y: 40 * move,
             duration: 1,
             ease: 'power3.out'
         });
@@ -245,39 +247,4 @@ function initContactProtections() {
             return false;
         });
     });
-}
-
-/* Mecanismo de sondeo usando getters para detectar si la consola DevTools está siendo ejecutada */
-function detectDevTools() {
-    let devToolsOpen = false;
-    const element = new Image();
-    
-    /* El getter se dispara cuando el navegador renderiza el objeto oculto en la consola */
-    Object.defineProperty(element, 'id', {
-        get: function() {
-            devToolsOpen = true;
-            console.warn('Alerta: Developer tools detectadas.');
-            return '';
-        }
-    });
-    
-    /* Comprobación de intervalo cada segundo limpiando consola para reactivar lectura */
-    setInterval(() => {
-        devToolsOpen = false;
-        console.log(element);
-        console.clear();
-        
-        /* Inyecta una superposición de advertencia en el DOM si el panel de desarrollador está activo */
-        if (devToolsOpen) {
-            const warningDiv = document.createElement('div');
-            warningDiv.style.cssText = 'position:fixed; bottom:10px; right:10px; background:#ff9800; color:#000; padding:5px 10px; font-size:12px; border-radius:5px; z-index:9999; font-family:monospace; opacity:0.7; pointer-events:none;';
-            warningDiv.textContent = '🔍 DevTools detectado';
-            
-            if (!document.querySelector('.devtools-warning')) {
-                warningDiv.classList.add('devtools-warning');
-                document.body.appendChild(warningDiv);
-                setTimeout(() => warningDiv.remove(), 3000);
-            }
-        }
-    }, 1000);
 }
