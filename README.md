@@ -178,14 +178,24 @@ Los recursos de `/public` se guardan en el navegador durante **un año**. Al ree
 El sitio se publica en **Vercel** con despliegue continuo:
 
 1. Cada push a `main` en GitHub genera un nuevo despliegue automáticamente.
-2. Los encabezados de caché se definen en `vercel.json` y solo aplican al despliegue de Vercel.
+2. Los encabezados de caché y de seguridad (`X-Frame-Options`, `X-Content-Type-Options`) se definen en `vercel.json` y solo aplican al despliegue de Vercel.
+3. La rama `development` es la de trabajo: los cambios se prueban ahí (Vercel genera una vista previa) y después se integran a `main`.
 
 ```json
 {
   "headers": [
     {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" }
+      ]
+    },
+    {
       "source": "/public/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
     }
   ]
 }
