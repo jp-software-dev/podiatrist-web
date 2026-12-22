@@ -118,9 +118,17 @@ function initMobileMenu() {
     const icon = menuToggle?.querySelector('i');
 
     if (menuToggle && navMenu) {
+        /* Refleja en el botón si el menú está abierto, para los lectores de pantalla */
+        const syncToggleState = () => {
+            const isOpen = navMenu.classList.contains('active');
+            menuToggle.setAttribute('aria-expanded', String(isOpen));
+            menuToggle.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+        };
+
         /* Alterna los estados del panel lateral y cambia a ícono X al hacer clic */
         menuToggle.addEventListener('click', () => {
             navMenu.classList.toggle('active');
+            syncToggleState();
             if (icon) {
                 icon.classList.toggle('ti-menu-2');
                 icon.classList.toggle('ti-x');
@@ -131,6 +139,7 @@ function initMobileMenu() {
         navLinks.forEach(link => {
             link.addEventListener('click', () => {
                 navMenu.classList.remove('active');
+                syncToggleState();
                 if (icon) {
                     icon.classList.add('ti-menu-2');
                     icon.classList.remove('ti-x');
@@ -142,6 +151,7 @@ function initMobileMenu() {
         window.addEventListener('scroll', () => {
             if (navMenu.classList.contains('active')) {
                 navMenu.classList.remove('active');
+                syncToggleState();
                 if (icon) {
                     icon.classList.add('ti-menu-2');
                     icon.classList.remove('ti-x');
