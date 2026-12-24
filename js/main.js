@@ -219,7 +219,6 @@ function initScrollSpy() {
 /* Maneja el enrutamiento semántico y aplica disuasivos básicos contra copiado de contenido */
 function initContactProtections() {
     const phoneLink = document.getElementById('phoneLink');
-    const emailLink = document.getElementById('emailLink');
 
     /* Intercepta eventos de clic para disparar llamadas sin revelar la etiqueta base a bots simples */
     if (phoneLink) {
@@ -233,13 +232,6 @@ function initContactProtections() {
         });
     }
 
-    /* Intercepta eventos para abrir aplicación de correos predeterminada */
-    if (emailLink) {
-        emailLink.addEventListener('click', (e) => {
-            e.preventDefault();
-            window.location.href = 'mailto:contacto@tudominio.com';
-        });
-    }
 
     /* Añade la atribución "Fuente:" a los datos copiados al portapapeles grandes */
     document.addEventListener('copy', (e) => {

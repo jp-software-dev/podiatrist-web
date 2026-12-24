@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🦶 Podiatry Clinic — Landing Page
+# 🦶 Clínica de Podología — Página de aterrizaje
 
-**Single-page website for an advanced clinical podiatry practice, focused on conversion, trust and performance.**
+**Sitio de una sola página para un consultorio de podología clínica avanzada, enfocado en conversión, confianza y rendimiento.**
 
-🌐 **Live site:** [consultorio-podologico.vercel.app](https://consultorio-podologico.vercel.app)
+🌐 **Sitio en vivo:** [consultorio-podologico.vercel.app](https://consultorio-podologico.vercel.app)
 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
@@ -12,143 +12,143 @@
 ![GSAP](https://img.shields.io/badge/gsap-%2388CE02.svg?style=for-the-badge&logo=greensock&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
-![Desktop weight](https://img.shields.io/badge/desktop%20weight-659%20KB-2ea44f?style=flat-square)
-![Mobile weight](https://img.shields.io/badge/mobile%20weight-470%20KB-2ea44f?style=flat-square)
-![Reduction](https://img.shields.io/badge/reduction-%E2%88%9292%25-2ea44f?style=flat-square)
-![No build](https://img.shields.io/badge/build-not%20required-informational?style=flat-square)
+![Peso en escritorio](https://img.shields.io/badge/peso%20escritorio-659%20KB-2ea44f?style=flat-square)
+![Peso en móvil](https://img.shields.io/badge/peso%20m%C3%B3vil-470%20KB-2ea44f?style=flat-square)
+![Reducción](https://img.shields.io/badge/reducci%C3%B3n-%E2%88%9292%25-2ea44f?style=flat-square)
+![Sin compilación](https://img.shields.io/badge/compilaci%C3%B3n-no%20requerida-informational?style=flat-square)
 
 </div>
 
 ---
 
-## 📑 Contents
+## 📑 Contenido
 
-- [Overview](#-overview)
-- [Features](#-features)
-- [Included services](#-included-services)
-- [Performance](#-performance)
-- [Tech stack](#-tech-stack)
-- [Project structure](#-project-structure)
-- [Running locally](#-running-locally)
-- [Maintenance guide](#-maintenance-guide)
-- [Deployment](#-deployment)
-- [Commit convention](#-commit-convention)
-- [Author](#-author)
+- [Descripción general](#-descripción-general)
+- [Funciones](#-funciones)
+- [Servicios incluidos](#-servicios-incluidos)
+- [Rendimiento](#-rendimiento)
+- [Tecnologías](#-tecnologías)
+- [Estructura del proyecto](#-estructura-del-proyecto)
+- [Ejecución local](#-ejecución-local)
+- [Guía de mantenimiento](#-guía-de-mantenimiento)
+- [Despliegue](#-despliegue)
+- [Convención de commits](#-convención-de-commits)
+- [Autor](#-autor)
 
 ---
 
-## 📌 Overview
+## 📌 Descripción general
 
-Professional, responsive landing page for a podiatry clinic. It presents the specialist, the treatment catalog, the office location and the direct contact channels, with the goal of turning visits into appointments booked through WhatsApp.
+Página de aterrizaje profesional y adaptable para una clínica de podología. Presenta al especialista, el catálogo de tratamientos, la ubicación del consultorio y los canales de contacto directo, con el objetivo de convertir las visitas en citas agendadas por WhatsApp.
 
-The project follows an **essential architecture**: plain HTML, CSS and JavaScript, with no frameworks and no build step, which keeps maintenance simple and load times minimal.
+El proyecto sigue una **arquitectura esencial**: HTML, CSS y JavaScript puros, sin frameworks ni paso de compilación, lo que mantiene simple el mantenimiento y mínimos los tiempos de carga.
 
-## ✨ Features
+## ✨ Funciones
 
-| | Feature | Description |
+| | Función | Descripción |
 | --- | --- | --- |
-| 🧭 | **Single page** | Smooth-scroll navigation between Home, About me, Services, Location and Contact, with no reloads. |
-| 💬 | **WhatsApp conversion** | Floating button and calls to action that open a direct chat to book appointments. |
-| 🎬 | **Video hero** | Lightweight background video with a gradient that keeps the text readable. |
-| 🩺 | **Service catalog** | Nine treatments in editorial rows with image, description and benefits. |
-| 👨‍⚕️ | **"About me" section** | Specialist profile with photo, education, specialization and experience. |
-| 📍 | **Interactive location** | Embedded map and accessible contact details. |
-| ✨ | **Reveal animations** | Staggered entrance on the hero and scroll reveals with GSAP and ScrollTrigger. If the system asks for reduced motion, there is only a fade. |
-| 📱 | **Fully responsive** | Mobile-first design that adapts to phones, tablets and desktop. |
+| 🧭 | **Una sola página** | Navegación con desplazamiento suave entre Inicio, Sobre mí, Servicios, Ubicación y Contacto, sin recargas. |
+| 💬 | **Conversión por WhatsApp** | Botón flotante y llamados a la acción que abren un chat directo para agendar citas. |
+| 🎬 | **Portada con video** | Video de fondo ligero con un degradado que mantiene legible el texto. |
+| 🩺 | **Catálogo de servicios** | Nueve tratamientos en filas editoriales con imagen, descripción y beneficios. |
+| 👨‍⚕️ | **Sección «Sobre mí»** | Perfil del especialista con foto, formación, especialización y experiencia. |
+| 📍 | **Ubicación interactiva** | Mapa incrustado y datos de contacto accesibles. |
+| ✨ | **Animaciones de aparición** | Entrada escalonada en la portada y apariciones al desplazarse con GSAP y ScrollTrigger. Si el sistema pide movimiento reducido, solo hay un fundido. |
+| 📱 | **Totalmente adaptable** | Diseño pensado primero para móvil que se ajusta a teléfonos, tabletas y escritorio. |
 
-## 🩺 Included services
+## 🩺 Servicios incluidos
 
-The services section presents nine treatments, each with an image, description and benefits:
+La sección de servicios presenta nueve tratamientos, cada uno con imagen, descripción y beneficios:
 
-1. Diagnostic consultation
-2. Ingrown toenails
-3. Clinical chiropody
-4. Onychomycosis
-5. Diabetic foot
-6. Orthopodiatry
-7. Biomechanical gait analysis
-8. Plantar wart treatment
-9. Podiatric laser therapy
+1. Consulta de diagnóstico
+2. Uñas enterradas
+3. Quiropodia clínica
+4. Onicomicosis
+5. Pie diabético
+6. Ortopodología
+7. Análisis biomecánico de la marcha
+8. Tratamiento de verrugas plantares
+9. Terapia láser podológica
 
-## ⚡ Performance
+## ⚡ Rendimiento
 
-Measured with Chrome against the site served locally, with the cache disabled:
+Medido con Chrome contra el sitio servido en local, con la caché desactivada:
 
-| Metric | Before | Now | Improvement |
+| Métrica | Antes | Ahora | Mejora |
 | --- | ---: | ---: | ---: |
-| Total weight — desktop | 8.4 MB | **659 KB** | −92% |
-| Total weight — mobile | 6.3 MB | **470 KB** | −93% |
-| Images (10) | ~21 MB | ~1.5 MB | −93% |
-| Hero video | 3.5 MB | 286 KB / 97 KB | −92% / −97% |
-| Icon font | 760 KB | 6 KB | −99% |
+| Peso total — escritorio | 8.4 MB | **659 KB** | −92% |
+| Peso total — móvil | 6.3 MB | **470 KB** | −93% |
+| Imágenes (10) | ~21 MB | ~1.5 MB | −93% |
+| Video de portada | 3.5 MB | 286 KB / 97 KB | −92% / −97% |
+| Fuente de iconos | 760 KB | 6 KB | −99% |
 
-> LCP was measured without simulating a slow network. For real values, run [PageSpeed Insights](https://pagespeed.web.dev/) on the production URL.
+> El LCP se midió sin simular una red lenta. Para obtener valores reales, ejecuta [PageSpeed Insights](https://pagespeed.web.dev/) sobre la URL de producción.
 
-### Techniques applied
+### Técnicas aplicadas
 
-- **WebP images** (quality 85, original resolution) served with `<picture>` and the original PNG as a fallback for browsers without support.
-- **Real dimensions** (`width` / `height`) on every image and on the video to reserve their space and avoid layout shifts (CLS).
-- **Lazy loading** with `loading="lazy"` and `decoding="async"` on all images.
-- **Own hero video**, with no audio track, in two resolutions: 720p for desktop and 360p for mobile (`<source media>`).
-- **WebP poster** of the video's first frame, preloaded with `fetchpriority="high"` to speed up LCP.
-- **Icon subset**: the Tabler Icons font contains only the 25 icons the site uses.
-- **Long-lived cache** (`max-age=31536000, immutable`) for every resource in `/public` on Vercel.
+- **Imágenes WebP** (calidad 85, resolución original) servidas con `<picture>` y el PNG original como respaldo para navegadores sin soporte.
+- **Dimensiones reales** (`width` / `height`) en cada imagen y en el video para reservar su espacio y evitar saltos de diseño (CLS).
+- **Carga diferida** con `loading="lazy"` y `decoding="async"` en todas las imágenes.
+- **Video de portada propio**, sin pista de audio, en dos resoluciones: 720p para escritorio y 360p para móvil (`<source media>`).
+- **Póster WebP** del primer cuadro del video, precargado con `fetchpriority="high"` para acelerar el LCP.
+- **Subconjunto de iconos**: la fuente de Tabler Icons contiene solo los 25 iconos que usa el sitio.
+- **Caché de larga duración** (`max-age=31536000, immutable`) para todos los recursos de `/public` en Vercel.
 
-## 🛠 Tech stack
+## 🛠 Tecnologías
 
-| Area | Tool |
+| Área | Herramienta |
 | --- | --- |
-| Markup | Semantic HTML5 |
-| Styles | CSS3: custom properties, Flexbox and Grid |
-| Interaction | Vanilla JavaScript (ES6+) |
-| Animations | GSAP 3 + ScrollTrigger |
-| Icons | Tabler Icons 2.47.0 (own subset) |
-| Typography | Montserrat and Open Sans (Google Fonts) |
-| Version control | Git and GitHub |
-| Hosting | Vercel (continuous deployment from `main`) |
+| Marcado | HTML5 semántico |
+| Estilos | CSS3: propiedades personalizadas, Flexbox y Grid |
+| Interacción | JavaScript puro (ES6+) |
+| Animaciones | GSAP 3 + ScrollTrigger |
+| Iconos | Tabler Icons 2.47.0 (subconjunto propio) |
+| Tipografía | Montserrat y Open Sans (Google Fonts) |
+| Control de versiones | Git y GitHub |
+| Alojamiento | Vercel (despliegue continuo desde `main`) |
 
-## 📁 Project structure
+## 📁 Estructura del proyecto
 
 ```
 podiatrist-web/
-├── index.html                     # Page structure
+├── index.html                     # Estructura de la página
 ├── css/
-│   ├── styles.css                 # Styles and breakpoints
-│   └── tabler-icons-subset.css    # Rules for the Tabler icons in use
+│   ├── styles.css                 # Estilos y puntos de quiebre
+│   └── tabler-icons-subset.css    # Reglas de los iconos de Tabler usados
 ├── js/
-│   └── main.js                    # Navigation, smooth scroll and animations
+│   └── main.js                    # Navegación, desplazamiento suave y animaciones
 ├── public/
 │   ├── icono_circular.ico         # Favicon
-│   ├── fonts/                     # Reduced icon font (~6 KB)
-│   ├── images/                    # WebP images + original PNG fallbacks
-│   └── videos/                    # Hero video (720p and 360p) and its WebP poster
-├── vercel.json                    # Cache headers for static resources
+│   ├── fonts/                     # Fuente de iconos reducida (~6 KB)
+│   ├── images/                    # Imágenes WebP + PNG originales de respaldo
+│   └── videos/                    # Video de portada (720p y 360p) y su póster WebP
+├── vercel.json                    # Cabeceras de caché para recursos estáticos
 └── README.md
 ```
 
-## 🚀 Running locally
+## 🚀 Ejecución local
 
-**Requirements:** a modern browser. Node.js is optional, only to start a local server.
+**Requisitos:** un navegador moderno. Node.js es opcional, solo para levantar un servidor local.
 
 ```bash
-# 1. Clone the repository
+# 1. Clonar el repositorio
 git clone https://github.com/jp-software-dev/podiatrist-web.git
 
-# 2. Enter the folder
+# 2. Entrar a la carpeta
 cd podiatrist-web
 
-# 3. Start a static server (or open index.html directly)
+# 3. Iniciar un servidor estático (o abrir index.html directamente)
 npx serve .
 ```
 
-There are no dependencies to install and no build step.
+No hay dependencias que instalar ni paso de compilación.
 
-## 🧰 Maintenance guide
+## 🧰 Guía de mantenimiento
 
-### Adding or replacing images
+### Agregar o reemplazar imágenes
 
-1. Convert the image to **WebP** (quality 85, maximum width 1600 px) and keep the original PNG next to it in `public/images/`.
-2. Insert it with `<picture>`, the WebP `<source>` first and the PNG `<img>` as the fallback:
+1. Convierte la imagen a **WebP** (calidad 85, máximo 1600 px de ancho) y conserva el PNG original junto a ella en `public/images/`.
+2. Insértala con `<picture>`, primero el `<source>` WebP y el `<img>` PNG como respaldo:
 
    ```html
    <picture>
@@ -157,29 +157,29 @@ There are no dependencies to install and no build step.
    </picture>
    ```
 
-3. Always use the image's real `width` and `height`.
+3. Usa siempre el `width` y `height` reales de la imagen.
 
-### Replacing the hero video
+### Reemplazar el video de portada
 
-1. Export two MP4 (H.264) versions with **no audio**: 1280×720 and 640×360.
-2. Extract the first frame and save it as a WebP poster.
-3. Put them in `public/videos/` with **new names** and update the paths in `index.html` (video, `<source>` and `<link rel="preload">`).
+1. Exporta dos versiones MP4 (H.264) **sin audio**: 1280×720 y 640×360.
+2. Extrae el primer cuadro y guárdalo como póster WebP.
+3. Ponlos en `public/videos/` con **nombres nuevos** y actualiza las rutas en `index.html` (video, `<source>` y `<link rel="preload">`).
 
-### Adding icons
+### Agregar iconos
 
-The icon font includes only the 25 icons the site uses. To add one from [Tabler Icons](https://tabler.io/icons), regenerate `public/fonts/tabler-icons-subset.woff` including its code and add its rule to `css/tabler-icons-subset.css`. Otherwise the icon will not be displayed.
+La fuente de iconos solo incluye los 25 que usa el sitio. Para agregar uno de [Tabler Icons](https://tabler.io/icons), vuelve a generar `public/fonts/tabler-icons-subset.woff` incluyendo su código y añade su regla a `css/tabler-icons-subset.css`. De lo contrario, el icono no se mostrará.
 
-### Cache and file names
+### Caché y nombres de archivo
 
-The browser stores the resources in `/public` for **one year**. When you replace an image, a video or a font, **change the file name**; if you reuse the name, visitors will keep seeing the old version.
+El navegador guarda los recursos de `/public` durante **un año**. Cuando reemplaces una imagen, un video o una fuente, **cambia el nombre del archivo**; si reutilizas el nombre, las visitas seguirán viendo la versión anterior.
 
-## 🚢 Deployment
+## 🚢 Despliegue
 
-The site is published on **Vercel** with continuous deployment:
+El sitio se publica en **Vercel** con despliegue continuo:
 
-1. Every push to `main` on GitHub creates a new deployment automatically.
-2. The cache and security headers (`X-Frame-Options`, `X-Content-Type-Options`) are defined in `vercel.json` and only apply to the Vercel deployment.
-3. `development` is the working branch: changes are tested there (Vercel generates a preview) and then merged into `main`.
+1. Cada subida a `main` en GitHub crea un despliegue nuevo automáticamente.
+2. Las cabeceras de caché y seguridad (`X-Frame-Options`, `X-Content-Type-Options`) se definen en `vercel.json` y solo aplican al despliegue de Vercel.
+3. `development` es la rama de trabajo: los cambios se prueban ahí (Vercel genera una vista previa) y después se integran a `main`.
 
 ```json
 {
@@ -201,18 +201,18 @@ The site is published on **Vercel** with continuous deployment:
 }
 ```
 
-## 📝 Commit convention
+## 📝 Convención de commits
 
-The history follows [Conventional Commits](https://www.conventionalcommits.org/):
+El historial sigue [Conventional Commits](https://www.conventionalcommits.org/es/):
 
-| Prefix | Use |
+| Prefijo | Uso |
 | --- | --- |
-| `feat` | New feature or section |
-| `fix` | Bug fix |
-| `perf` | Performance improvement |
-| `style` | Visual or style changes that do not alter the logic |
-| `docs` | Documentation |
+| `feat` | Función o sección nueva |
+| `fix` | Corrección de errores |
+| `perf` | Mejora de rendimiento |
+| `style` | Cambios visuales o de estilo que no alteran la lógica |
+| `docs` | Documentación |
 
-## 👤 Author
+## 👤 Autor
 
 **Juan Pablo Mercado** — [@jp-software-dev](https://github.com/jp-software-dev)
