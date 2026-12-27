@@ -19,6 +19,8 @@
   
   <link rel="preload" as="image" href="public/videos/hero-poster.webp" type="image/webp" fetchpriority="high">
   <link rel="icon" href="public/icono_circular.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://maps.google.com">
+  <link rel="preconnect" href="https://maps.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tabler-icons-subset.css">
   <link rel="stylesheet" href="css/styles.css" />
@@ -374,12 +376,14 @@
         <div class="ubicacion-grid">
           <div class="map-frame reveal">
             <iframe 
-              src="https://maps.google.com/maps?q=Ciudad%20de%20M%C3%A9xico&t=&z=11&ie=UTF8&iwloc=&output=embed" 
+              data-src="https://maps.google.com/maps?q=Ciudad%20de%20M%C3%A9xico&t=&z=11&ie=UTF8&iwloc=&output=embed" 
               allowfullscreen="" 
-              loading="lazy" 
               referrerpolicy="no-referrer-when-downgrade"
               title="Ubicación de la Clínica Podológica en Ciudad de México">
             </iframe>
+            <noscript>
+              <iframe src="https://maps.google.com/maps?q=Ciudad%20de%20M%C3%A9xico&t=&z=11&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de la Clínica Podológica en Ciudad de México"></iframe>
+            </noscript>
           </div>
           
           <div class="info-grid reveal">
@@ -472,7 +476,7 @@
             </div>
             <div class="footer-contact-item">
               <i class="ti ti-mail"></i>
-              tu correo aquí
+              <p>tu correo aquí</p>
             </div>
             <div class="footer-contact-item">
               <i class="ti ti-clock"></i>

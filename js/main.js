@@ -250,3 +250,28 @@ function initContactProtections() {
         });
     });
 }
+
+/* Carga el mapa antes de que el visitante llegue a la sección: al terminar la página, en un
+   momento libre, o antes si la sección ya está cerca. Así no tarda en aparecer al hacer scroll. */
+document.addEventListener('DOMContentLoaded', () => {
+    const mapa = document.querySelector('.map-frame iframe[data-src]');
+    if (!mapa) return;
+    let cargado = false;
+    const cargar = () => {
+        if (cargado) return;
+        cargado = true;
+        mapa.src = mapa.dataset.src;
+    };
+    if ('IntersectionObserver' in window) {
+        const seccion = document.getElementById('ubicacion') || mapa;
+        new IntersectionObserver((entradas, obs) => {
+            if (entradas.some(e => e.isIntersecting)) { cargar(); obs.disconnect(); }
+        }, { rootMargin: '2500px 0px' }).observe(seccion);
+    }
+    const alTerminar = () => {
+        if ('requestIdleCallback' in window) requestIdleCallback(cargar, { timeout: 3000 });
+        else setTimeout(cargar, 2000);
+    };
+    if (document.readyState === 'complete') alTerminar();
+    else window.addEventListener('load', alTerminar, { once: true });
+});
