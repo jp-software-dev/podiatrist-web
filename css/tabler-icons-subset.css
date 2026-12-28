@@ -2,7 +2,7 @@
  * Tabler Icons 2.47.0 by tabler - https://tabler.io (subset: solo los iconos usados en el sitio)
  * License - https://github.com/tabler/tabler-icons/blob/master/LICENSE
  */
-@font-face{font-family:"tabler-icons";font-style:normal;font-weight:400;src:url("../public/fonts/tabler-icons-subset.woff") format("woff")}
+@font-face{font-family:"tabler-icons";font-style:normal;font-weight:400;src:url("../public/fonts/tabler-icons-subset.woff?v=2") format("woff")}
 .ti{font-family:"tabler-icons" !important;speak:none;font-style:normal;font-weight:normal;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 .ti-activity:before{content:"\ed23"}
 .ti-bolt:before{content:"\ea38"}
