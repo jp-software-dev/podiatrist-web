@@ -21,6 +21,16 @@
 
 ---
 
+## Recorrido del sitio
+
+<img src="docs/recorrido.gif" alt="Recorrido en video de todo el sitio" width="100%">
+
+<table>
+<tr><td width="50%" valign="top"><img src="docs/inicio.jpg" alt="Inicio" width="100%"><br><sub>Inicio</sub></td></tr>
+</table>
+
+**Redes enlazadas en el pie:** [Facebook](https://www.facebook.com/profile.php?id=61591900231802) · [Instagram](https://www.instagram.com/vanguard.devsec) · [TikTok](https://www.tiktok.com/@vanguarddevsec) · [YouTube](https://www.youtube.com/@vanguarddevsec) · [LinkedIn](https://www.linkedin.com/in/vanguarddevsec), de Vanguard DevSec. El botón flotante abre su WhatsApp.
+
 ## 📑 Contenido
 
 - [Descripción general](#-descripción-general)
