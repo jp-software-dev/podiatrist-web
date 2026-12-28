@@ -1080,13 +1080,13 @@ h1, h2, h3, h4 {
 
 /* Floating WhatsApp */
 
-/* Estiliza y fija el botón en la esquina inferior derecha con colores oficiales */
+/* Botón circular de 70 px (60 px en teléfono) con doble latido, como en Café Rústico */
 .whatsapp-float {
   position: fixed;
-  bottom: 24px;
-  right: 24px;
-  width: 56px;
-  height: 56px;
+  bottom: 30px;
+  right: 30px;
+  width: 70px;
+  height: 70px;
   background-color: #25d366;
   color: var(--white);
   border-radius: 50%;
@@ -1095,98 +1095,68 @@ h1, h2, h3, h4 {
   justify-content: center;
   text-decoration: none;
   z-index: 1000;
-  box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
-  transition: var(--transition);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  animation: pulse-wa 1.6s ease-in-out infinite;
+  transition: transform 0.3s;
 }
 
-/* Icono en SVG: queda centrado dentro del círculo y escala con el botón */
 .whatsapp-float svg {
   width: 32px;
   height: 32px;
 }
 
-/* Clase de utilidad para aplicar la animación de pulsación infinita al botón */
-.pulse-ring {
-  animation: pulse 2s infinite;
+/* Dos latidos seguidos y una onda verde que se expande */
+@keyframes pulse-wa {
+  0% { scale: 1; box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
+  14% { scale: 1.12; }
+  28% { scale: 1; }
+  42% { scale: 1.12; }
+  70% { scale: 1; box-shadow: 0 0 0 20px rgba(37, 211, 102, 0); }
+  100% { scale: 1; box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
 }
 
-/* Fotogramas clave para crear la ilusión de latidos verdes alrededor del botón flotante */
-@keyframes pulse {
-  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
-  70% { transform: scale(1); box-shadow: 0 0 0 20px rgba(37, 211, 102, 0); }
-  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
-}
-
-/* Nube de mensaje a la izquierda del botón: es un elemento hermano para que no palpite con él */
-.whatsapp-bubble {
-  position: fixed;
-  bottom: 31px;
-  right: 96px;
-  padding: 10px 18px;
+/* Nube de mensaje a la izquierda del botón */
+.whatsapp-float::before {
+  content: "¿Hablamos?";
+  position: absolute;
+  right: calc(100% + 14px);
+  top: 50%;
+  padding: 10px 16px;
+  border-radius: 999px;
   background-color: var(--white);
   color: var(--text-dark);
   font-family: var(--font-headers);
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   font-weight: 600;
-  line-height: 1.4;
+  line-height: 1.2;
   white-space: nowrap;
-  border-radius: 999px;
-  box-shadow: var(--shadow-xl);
-  z-index: 1000;
-  pointer-events: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
   opacity: 0;
-  visibility: hidden;
-  transform: translateX(8px);
-  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+  translate: 8px -50%;
+  pointer-events: none;
+  transition: opacity 0.2s, translate 0.2s;
 }
 
-/* Piquito de la nube, apuntando hacia el botón */
-.whatsapp-bubble::after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  right: -5px;
-  width: 12px;
-  height: 12px;
-  background-color: var(--white);
-  transform: translateY(-50%) rotate(45deg);
-}
+/* Al enfocar con teclado o pasar el mouse se detiene el latido y aparece la nube */
+.whatsapp-float:focus-visible { animation: none; }
+.whatsapp-float:focus-visible::before { opacity: 1; translate: 0 -50%; }
 
-/* Muestra la nube al enfocar el botón con el teclado */
-.whatsapp-float:focus-visible + .whatsapp-bubble {
-  opacity: 1;
-  visibility: visible;
-  transform: translateX(0);
-}
-
-/* Muestra la nube al pasar el mouse (solo en equipos con mouse, para que no se quede pegada en móviles) */
 @media (hover: hover) {
-  .whatsapp-float:hover + .whatsapp-bubble {
-    opacity: 1;
-    visibility: visible;
-    transform: translateX(0);
+  .whatsapp-float:hover { animation: none; transform: scale(1.1); }
+  .whatsapp-float:hover::before { opacity: 1; translate: 0 -50%; }
+}
+
+@media (max-width: 576px) {
+  .whatsapp-float {
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
   }
 }
 
-/* Le da más presencia visual al botón flotante de WhatsApp en pantallas de escritorio */
-@media (min-width: 1024px) {
-  .whatsapp-float {
-    bottom: 32px;
-    right: 32px;
-    width: 64px;
-    height: 64px;
-  }
-
-  .whatsapp-float svg {
-    width: 36px;
-    height: 36px;
-  }
-
-  /* Reubica la nube para que siga centrada respecto al botón más grande */
-  .whatsapp-bubble {
-    bottom: 43px;
-    right: 112px;
-  }
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-float { animation: none; }
 }
 
 /* Responsive Mobile Nav */
