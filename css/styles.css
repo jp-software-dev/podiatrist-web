@@ -1087,6 +1087,57 @@ h1, h2, h3, h4 {
   100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
 }
 
+/* Nube de mensaje a la izquierda del botón: es un elemento hermano para que no palpite con él */
+.whatsapp-bubble {
+  position: fixed;
+  bottom: 31px;
+  right: 96px;
+  padding: 10px 18px;
+  background-color: var(--white);
+  color: var(--text-dark);
+  font-family: var(--font-headers);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+  border-radius: 999px;
+  box-shadow: var(--shadow-xl);
+  z-index: 1000;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(8px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+}
+
+/* Piquito de la nube, apuntando hacia el botón */
+.whatsapp-bubble::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -5px;
+  width: 12px;
+  height: 12px;
+  background-color: var(--white);
+  transform: translateY(-50%) rotate(45deg);
+}
+
+/* Muestra la nube al enfocar el botón con el teclado */
+.whatsapp-float:focus-visible + .whatsapp-bubble {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+/* Muestra la nube al pasar el mouse (solo en equipos con mouse, para que no se quede pegada en móviles) */
+@media (hover: hover) {
+  .whatsapp-float:hover + .whatsapp-bubble {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+  }
+}
+
 /* Le da más presencia visual al botón flotante de WhatsApp en pantallas de escritorio */
 @media (min-width: 1024px) {
   .whatsapp-float {
@@ -1099,6 +1150,12 @@ h1, h2, h3, h4 {
   .whatsapp-float svg {
     width: 36px;
     height: 36px;
+  }
+
+  /* Reubica la nube para que siga centrada respecto al botón más grande */
+  .whatsapp-bubble {
+    bottom: 43px;
+    right: 112px;
   }
 }
 
