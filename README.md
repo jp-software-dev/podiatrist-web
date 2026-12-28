@@ -48,9 +48,9 @@ El proyecto sigue una **arquitectura esencial**: HTML, CSS y JavaScript puros, s
 | | Función | Descripción |
 | --- | --- | --- |
 | 🧭 | **Una sola página** | Navegación con desplazamiento suave entre Inicio, Sobre mí, Servicios, Ubicación y Contacto, sin recargas. |
-| 💬 | **Conversión por WhatsApp** | Botón flotante y llamados a la acción que abren un chat directo para agendar citas. |
+| 💬 | **Conversión por WhatsApp** | Botón flotante que abre un chat directo para agendar citas. |
 | 🎬 | **Portada con video** | Video de fondo ligero con un degradado que mantiene legible el texto. |
-| 🩺 | **Catálogo de servicios** | Nueve tratamientos en filas editoriales con imagen, descripción y beneficios. |
+| 🩺 | **Catálogo de servicios** | Nueve tratamientos en filas editoriales con imagen, descripción, beneficios y precio inicial. |
 | 👨‍⚕️ | **Sección «Sobre mí»** | Perfil del especialista con foto, formación, especialización y experiencia. |
 | 📍 | **Ubicación interactiva** | Mapa incrustado y datos de contacto accesibles. |
 | ✨ | **Animaciones de aparición** | Entrada escalonada en la portada y apariciones al desplazarse con GSAP y ScrollTrigger. Si el sistema pide movimiento reducido, solo hay un fundido. |
@@ -58,17 +58,17 @@ El proyecto sigue una **arquitectura esencial**: HTML, CSS y JavaScript puros, s
 
 ## 🩺 Servicios incluidos
 
-La sección de servicios presenta nueve tratamientos, cada uno con imagen, descripción y beneficios:
+La sección de servicios presenta nueve tratamientos, cada uno con imagen, descripción, beneficios y precio inicial en pesos mexicanos. Al ser un sitio de ejemplo, los precios son ficticios:
 
-1. Consulta de diagnóstico
-2. Uñas enterradas
-3. Quiropodia clínica
-4. Onicomicosis
-5. Pie diabético
-6. Ortopodología
-7. Análisis biomecánico de la marcha
-8. Tratamiento de verrugas plantares
-9. Terapia láser podológica
+1. Consulta de diagnóstico — desde $400 MXN
+2. Uñas enterradas — desde $700 MXN
+3. Quiropodia clínica — desde $500 MXN
+4. Onicomicosis — desde $600 MXN
+5. Pie diabético — desde $650 MXN
+6. Ortopodología — desde $2,200 MXN
+7. Análisis biomecánico de la marcha — desde $900 MXN
+8. Tratamiento de verrugas plantares — desde $750 MXN
+9. Terapia láser podológica — desde $600 MXN
 
 ## ⚡ Rendimiento
 
