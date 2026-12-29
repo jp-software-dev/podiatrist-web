@@ -26,10 +26,12 @@
 <img src="docs/recorrido.gif" alt="Recorrido en video de todo el sitio" width="100%">
 
 <table>
-<tr><td width="50%" valign="top"><img src="docs/inicio.jpg" alt="Inicio" width="100%"><br><sub>Inicio</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/inicio.jpg" alt="Inicio" width="100%"><br><sub>Inicio</sub></td><td width="50%" valign="top"><img src="docs/sobre-mi.jpg" alt="Sobre mí" width="100%"><br><sub>Sobre mí</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/servicios.jpg" alt="Servicios" width="100%"><br><sub>Servicios</sub></td><td width="50%" valign="top"><img src="docs/ubicacion.jpg" alt="Ubicación" width="100%"><br><sub>Ubicación</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/contacto.jpg" alt="Contacto" width="100%"><br><sub>Contacto</sub></td></tr>
 </table>
 
-**Redes enlazadas en el pie:** [LinkedIn](https://www.linkedin.com/in/vanguarddevsec) · [Facebook](https://www.facebook.com/profile.php?id=61591900231802) · [Instagram](https://www.instagram.com/vanguard.devsec) · [TikTok](https://www.tiktok.com/@vanguarddevsec) · [YouTube](https://www.youtube.com/@vanguarddevsec), de Vanguard DevSec. El botón flotante abre su WhatsApp.
+El pie enlaza a las redes sociales y el botón flotante abre WhatsApp.
 
 ## 📑 Contenido
 
